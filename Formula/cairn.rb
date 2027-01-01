@@ -1,28 +1,28 @@
 class Cairn < Formula
   desc "Terminal-based coding agent, built by Cairn"
   homepage "https://github.com/cairn/cairn"
-  version "0.5.3"
+  version "0.5.4"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/cairn/cairn/releases/download/v0.5.3/cairn-code-macos-aarch64"
-      sha256 "79d93ee99a8c1379b4a17bd8ed1ae33f23a78337ba67400740c48942225dbcf8"
+      url "https://github.com/cairn/cairn/releases/download/v0.5.4/cairn-code-macos-aarch64"
+      sha256 "eb52621254ef0e9231977d1f1193bbf9e6d92139a2f974c847643f5cff9e1edd"
     end
     on_intel do
-      url "https://github.com/cairn/cairn/releases/download/v0.5.3/cairn-code-macos-x86_64"
-      sha256 "bdbe9786353468697d74dee63e5f029c4491ef9b340f921ac1646fa297cd473a"
+      url "https://github.com/cairn/cairn/releases/download/v0.5.4/cairn-code-macos-x86_64"
+      sha256 "7c332f25a06a675c6fa7754ac49732e9b73099f418765a32a897f1183df7583b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cairn/cairn/releases/download/v0.5.3/cairn-code-linux-aarch64"
-      sha256 "cfca9058084175fcdd48f51534da6b198e2c49a28e0bfe13d305b06c75fbd93c"
+      url "https://github.com/cairn/cairn/releases/download/v0.5.4/cairn-code-linux-aarch64"
+      sha256 "c5e6874586fb28b2610d5ee7f5698e64344ec327e20f11820654d0417edcbac9"
     end
     on_intel do
-      url "https://github.com/cairn/cairn/releases/download/v0.5.3/cairn-code-linux-x86_64"
-      sha256 "ec9a2264af34c2d0d22800e3ec243bc36bb186de0e86981fc5b3da919727ea8c"
+      url "https://github.com/cairn/cairn/releases/download/v0.5.4/cairn-code-linux-x86_64"
+      sha256 "a964e26b8c900ef9d2de5f319020f7c726bb93034b071a6ad00bf0824daa07fc"
     end
   end
 
